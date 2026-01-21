@@ -1,0 +1,15 @@
+Create an SSH key pair with the following requirements:
+
+The name of the SSH key pair should be chiquito-kp
+
+The key pair type must be rsa.
+
+Creamos la key
+```
+ssh-keygen -t rsa -f chiquito-kp
+```
+
+Verificamos que se encuentre el par de keys creadas
+```
+ls -lah
+```
